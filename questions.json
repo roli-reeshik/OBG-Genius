@@ -1,0 +1,409 @@
+[
+  {
+    "id": "q-1",
+    "question": "The primary function of the testes is to:",
+    "options": [
+      "Secrete seminal fluid",
+      "Produce sperm and testosterone",
+      "Store sperm",
+      "Transport sperm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-2",
+    "question": "Sperm maturation occurs in the:",
+    "options": [
+      "Seminiferous tubules",
+      "Vas deferens",
+      "Epididymis",
+      "Prostate gland"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-3",
+    "question": "Leydig cells secrete:",
+    "options": [
+      "FSH",
+      "LH",
+      "Testosterone",
+      "Estrogen"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-4",
+    "question": "The gland contributing maximum volume to semen is:",
+    "options": [
+      "Prostate",
+      "Bulbourethral gland",
+      "Seminal vesicle",
+      "Cowper’s gland"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-5",
+    "question": "The muscle responsible for thermoregulation of testes is:",
+    "options": [
+      "Cremaster muscle",
+      "Dartos muscle",
+      "Bulbospongiosus",
+      "Ischiocavernosus"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q-6",
+    "question": "Which of the following are layers covering the testes?",
+    "options": [
+      "Dartos, cremaster, tunica albuginea",
+      "Tunica vaginalis, tunica albuginea, tunica vasculosa",
+      "Skin, dartos, cremaster",
+      "Perimetrium, myometrium, endometrium"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-7",
+    "question": "Which structure carries sperm from the epididymis to the ejaculatory duct?",
+    "options": [
+      "Urethra",
+      "Seminiferous tubules",
+      "Vas deferens",
+      "Rete testis"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-8",
+    "question": "Optimal temperature for spermatogenesis is:",
+    "options": [
+      "37°C",
+      "35°C",
+      "33°C",
+      "31°C"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-9",
+    "question": "The hormone that initiates spermatogenesis is:",
+    "options": [
+      "LH",
+      "FSH",
+      "Prolactin",
+      "Estrogen"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-10",
+    "question": "Sertoli cells are responsible for:",
+    "options": [
+      "Testosterone secretion",
+      "Nourishment of developing sperm",
+      "Semen formation",
+      "Ejaculation"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-11",
+    "question": "The enzyme helping sperm penetrate the ovum is:",
+    "options": [
+      "Hyaluronidase",
+      "Amylase",
+      "Lipase",
+      "Pepsin"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q-12",
+    "question": "Normal pH of semen is:",
+    "options": [
+      "Acidic",
+      "Neutral",
+      "Slightly alkaline",
+      "Highly alkaline"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-13",
+    "question": "The main function of the prostate gland is to:",
+    "options": [
+      "Nourish sperm",
+      "Store sperm",
+      "Activate and increase motility of sperm",
+      "Produce testosterone"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-14",
+    "question": "Which muscle helps in thermoregulation of the testes?",
+    "options": [
+      "Dartos muscle",
+      "Cremaster muscle",
+      "Bulbospongiosus",
+      "Ischiocavernosus"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-15",
+    "question": "The uterus is a:",
+    "options": [
+      "Muscular tubular organ",
+      "Muscular hollow organ",
+      "Glandular organ",
+      "Solid organ"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-16",
+    "question": "The normal position of the uterus is:",
+    "options": [
+      "Retroverted and retroflexed",
+      "Anteverted and anteflexed",
+      "Vertical",
+      "Transverse"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-17",
+    "question": "The uterus is normally located between the:",
+    "options": [
+      "Bladder and rectum",
+      "Rectum and sigmoid colon",
+      "Bladder and small intestine",
+      "Vagina and rectum"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": "q-18",
+    "question": "The average length of the adult uterus is:",
+    "options": [
+      "5 cm",
+      "6 cm",
+      "7.5 cm",
+      "9 cm"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-19",
+    "question": "The normal weight of the uterus in a nulliparous woman is approximately:",
+    "options": [
+      "30 g",
+      "50 g",
+      "60 g",
+      "90 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-20",
+    "question": "The upper rounded part of the uterus is called the:",
+    "options": [
+      "Body",
+      "Isthmus",
+      "Fundus",
+      "Cervix"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-21",
+    "question": "The narrow part between the body and cervix of the uterus is known as:",
+    "options": [
+      "Fundus",
+      "Isthmus",
+      "Internal os",
+      "External os"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-22",
+    "question": "The muscular layer of the uterus is called:",
+    "options": [
+      "Perimetrium",
+      "Myometrium",
+      "Endometrium",
+      "Adventitia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-23",
+    "question": "The outermost layer covering the uterus is the:",
+    "options": [
+      "Endometrium",
+      "Myometrium",
+      "Perimetrium",
+      "Mucosa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-24",
+    "question": "The cervical canal opens into the uterine cavity through the:",
+    "options": [
+      "External os",
+      "Internal os",
+      "Cervical sinus",
+      "Vaginal fornix"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-25",
+    "question": "Which ligament primarily maintains the anteverted position of the uterus?",
+    "options": [
+      "Broad ligament",
+      "Round ligament",
+      "Uterosacral ligament",
+      "Cardinal ligament"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-26",
+    "question": "The blood supply of the uterus is mainly by the:",
+    "options": [
+      "Ovarian artery",
+      "Internal iliac artery",
+      "Uterine artery",
+      "External iliac artery"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-27",
+    "question": "The venous drainage of the uterus occurs through the:",
+    "options": [
+      "Pampiniform plexus",
+      "Uterine venous plexus",
+      "Internal pudendal vein",
+      "Ovarian vein"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-28",
+    "question": "The nerve supply of the uterus is mainly through:",
+    "options": [
+      "Pudendal nerve",
+      "Pelvic splanchnic nerves",
+      "Hypogastric plexus",
+      "Femoral nerve"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-29",
+    "question": "The primary female reproductive organ is the:",
+    "options": [
+      "Uterus",
+      "Ovary",
+      "Vagina",
+      "Fallopian tube"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-30",
+    "question": "Fertilization normally occurs in the:",
+    "options": [
+      "Uterus",
+      "Cervix",
+      "Ampulla of fallopian tube",
+      "Ovary"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-31",
+    "question": "The layer shed during menstruation is:",
+    "options": [
+      "Perimetrium",
+      "Myometrium",
+      "Endometrium",
+      "Serosa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-32",
+    "question": "Fimbriae are present in the:",
+    "options": [
+      "Uterus",
+      "Ovary",
+      "Cervix",
+      "Fallopian tube"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": "q-33",
+    "question": "Ovulation is triggered by a surge of:",
+    "options": [
+      "FSH",
+      "Estrogen",
+      "Progesterone",
+      "LH"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": "q-34",
+    "question": "Progesterone is mainly responsible for:",
+    "options": [
+      "Ovulation",
+      "Secondary sexual characteristics",
+      "Maintenance of pregnancy",
+      "Follicular growth"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-35",
+    "question": "Implantation normally occurs in the:",
+    "options": [
+      "Cervix",
+      "Myometrium",
+      "Endometrium",
+      "Fallopian tube"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": "q-36",
+    "question": "The hormone responsible for milk ejection is:",
+    "options": [
+      "Prolactin",
+      "Oxytocin",
+      "Estrogen",
+      "Progesterone"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": "q-37",
+    "question": "Which hormone causes secondary sexual characteristics in females?",
+    "options": [
+      "Progesterone",
+      "Estrogen",
+      "LH",
+      "FSH"
+    ],
+    "correctAnswer": 1
+  }
+]
